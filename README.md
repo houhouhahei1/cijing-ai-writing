@@ -46,6 +46,7 @@
 
 ## 四、中文网文、短篇与剧作实战指南库（持续更新）
 
+- [兼职下班 2 小时怎么稳定日更 4000 字？上班族网文作者的真实节奏拆分](guides/day-15-part-time-2h-4000-words-workflow.md)
 - [写到 30 万字怎么防止 AI 吃书忘人设？长篇网文跨章记忆实战方案](guides/day-01-long-novel-no-amnesia.md)
 - [网页端 AI 聊天框 vs 本地桌面工作站：日更 6000 字实测差距有多大？](guides/day-02-desktop-vs-web-ai-writing.md)
 - [为什么读者一眼看出 AI 味？网文「去翻译腔、留人味」原位微创精修清单](guides/day-03-de-ai-writing-workflow.md)
